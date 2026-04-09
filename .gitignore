@@ -1,0 +1,52 @@
+# CMake out-of-source build directories
+/build/
+/cmake-build-*/
+
+# In-source CMake/CTest generated files
+/CMakeCache.txt
+/CMakeFiles/
+/cmake_install.cmake
+/CTestTestfile.cmake
+/DartConfiguration.tcl
+/Makefile
+/compile_commands.json
+/install_manifest.txt
+/Testing/
+
+# Common native build artifacts
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Sanitizer/profile/coverage artifacts
+*.profraw
+*.profdata
+*.gcno
+*.gcda
+*.gcov
+coverage/
+lcov.info
+
+# Local logs and runtime dumps
+*.log
+core
+core.*
+
+# Editor/IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS junk
+.DS_Store
+Thumbs.db

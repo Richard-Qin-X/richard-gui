@@ -1,0 +1,43 @@
+add_executable(rgui_test_shared_memory unit/platform/shared_memory_test.cc)
+target_link_libraries(rgui_test_shared_memory PRIVATE rgui_platform_linux)
+rgui_set_default_warnings(rgui_test_shared_memory)
+
+add_executable(rgui_test_unix_socket unit/platform/unix_socket_test.cc)
+target_link_libraries(rgui_test_unix_socket PRIVATE rgui_platform_linux)
+rgui_set_default_warnings(rgui_test_unix_socket)
+
+add_executable(rgui_test_window_manager unit/server/window_manager_test.cc)
+target_link_libraries(rgui_test_window_manager PRIVATE rgui_server)
+rgui_set_default_warnings(rgui_test_window_manager)
+
+add_executable(rgui_test_session_resource unit/server/session_resource_test.cc)
+target_link_libraries(rgui_test_session_resource PRIVATE rgui_server)
+rgui_set_default_warnings(rgui_test_session_resource)
+
+add_executable(rgui_test_compositor unit/server/compositor_test.cc)
+target_link_libraries(rgui_test_compositor PRIVATE rgui_server)
+rgui_set_default_warnings(rgui_test_compositor)
+
+add_executable(rgui_test_runtime_quota_integration
+			   unit/server/runtime_quota_integration_test.cc)
+target_link_libraries(rgui_test_runtime_quota_integration PRIVATE rgui_server)
+rgui_set_default_warnings(rgui_test_runtime_quota_integration)
+
+add_executable(rgui_test_runtime_rate_limit_integration
+			   unit/server/runtime_rate_limit_integration_test.cc)
+target_link_libraries(rgui_test_runtime_rate_limit_integration PRIVATE rgui_server)
+rgui_set_default_warnings(rgui_test_runtime_rate_limit_integration)
+
+add_executable(rgui_test_fork_server_client_e2e
+               integration/fork_server_client_e2e_test.cc)
+target_link_libraries(rgui_test_fork_server_client_e2e PRIVATE rgui_client)
+rgui_set_default_warnings(rgui_test_fork_server_client_e2e)
+
+add_test(NAME shared_memory COMMAND rgui_test_shared_memory)
+add_test(NAME unix_socket COMMAND rgui_test_unix_socket)
+add_test(NAME window_manager COMMAND rgui_test_window_manager)
+add_test(NAME session_resource COMMAND rgui_test_session_resource)
+add_test(NAME compositor COMMAND rgui_test_compositor)
+add_test(NAME runtime_quota_integration COMMAND rgui_test_runtime_quota_integration)
+add_test(NAME runtime_rate_limit_integration COMMAND rgui_test_runtime_rate_limit_integration)
+add_test(NAME fork_server_client_e2e COMMAND rgui_test_fork_server_client_e2e)

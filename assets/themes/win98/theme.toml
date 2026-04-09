@@ -1,0 +1,79 @@
+[meta]
+name = "win98-classic"
+version = "1.0.0"
+description = "Windows 98 classic inspired theme tokens"
+
+[palette]
+desktop = "#008080"
+window_face = "#C0C0C0"
+window_text = "#000000"
+window_frame = "#000000"
+active_title_start = "#0A246A"
+active_title_end = "#1F61C5"
+active_title_text = "#FFFFFF"
+inactive_title_start = "#7A7A7A"
+inactive_title_end = "#9E9E9E"
+inactive_title_text = "#EAEAEA"
+button_face = "#C0C0C0"
+button_text = "#000000"
+button_disabled_text = "#808080"
+button_highlight = "#FFFFFF"
+button_shadow = "#808080"
+button_dark_shadow = "#404040"
+menu_face = "#C0C0C0"
+menu_text = "#000000"
+menu_hot_track = "#000080"
+menu_hot_text = "#FFFFFF"
+selection_bg = "#000080"
+selection_text = "#FFFFFF"
+tooltip_bg = "#FFFFE1"
+tooltip_text = "#000000"
+
+[metrics]
+border_px = 1
+frame_thickness_px = 3
+bevel_outer_px = 1
+bevel_inner_px = 1
+titlebar_height_px = 18
+control_height_px = 20
+button_min_width_px = 68
+icon_size_px = 16
+resize_grip_size_px = 16
+taskbar_height_px = 28
+menu_item_height_px = 20
+
+[window]
+show_gradient_title = true
+use_double_bevel = true
+caption_button_size_px = 14
+caption_button_gap_px = 2
+padding_px = 6
+
+[button]
+pressed_offset_px = 1
+focus_rect_inset_px = 3
+use_dither_fill = false
+
+[taskbar]
+enabled = true
+position = "bottom"
+show_start_button = true
+start_button_label = "Start"
+show_clock = false
+task_button_min_width_px = 120
+task_button_max_width_px = 220
+
+[menu]
+show_left_gutter = false
+separator_height_px = 2
+
+[font]
+family = "MS Sans Serif"
+fallback = "Tahoma"
+size_px = 12
+weight = 400
+
+[cursor]
+name = "classic_arrow"
+hotspot_x = 0
+hotspot_y = 0
